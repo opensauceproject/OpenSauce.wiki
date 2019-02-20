@@ -31,3 +31,8 @@ Bonus :
 - Question sous forme de vidéo
 - Chat textuel dans le salon
 - Possibilité de définir un maximum de joueurs
+
+### Partie technique
+- Utilisation du framework Django
+- Utilisation de bootstrap pour le frontend.
+- Pas d'utilisation d'autre framework particulier.
