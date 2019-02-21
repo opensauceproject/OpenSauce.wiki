@@ -6,7 +6,7 @@
 
 Hue : `30`\
 Saturation `100%`\
-Ligntness : `27 %`\
+Ligntness : `27 %`
 
 - Couleur principale : `#FFC88F`
 - Couleur secondaire : `#8FFFBE`
