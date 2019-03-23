@@ -1,15 +1,19 @@
-# Base
-- Noir : `#00171A`
-- Blanc : `#DBFCFF`
+We used bootstrap default theme instead
 
-# Couleur
+***
 
-Hue : `30`\
-Saturation `100%`\
-Ligntness : `27 %`
+> # Base
+> - Noir : `#00171A`
+> - Blanc : `#DBFCFF`
 
-- Couleur principale : `#FFC88F`
-- Couleur secondaire : `#8FFFBE`
-- Liens : `#8FF5FF`
-- Mise en édivence : `#8F98FF`
-- Libre : `#D18FFF`
+> # Couleur
+
+> Hue : `30`\
+> Saturation `100%`\
+> Ligntness : `27 %`
+
+> - Couleur principale : `#FFC88F`
+> - Couleur secondaire : `#8FFFBE`
+> - Liens : `#8FF5FF`
+> - Mise en évidence : `#8F98FF`
+> - Libre : `#D18FFF`
