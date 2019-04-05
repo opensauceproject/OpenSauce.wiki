@@ -1,5 +1,5 @@
 # But du projet
-Réaliser un party-game multijoueurs en ligne en temps réel qui, à l'image d'un blindtest, vise à faire deviner aux utilisateurs connectés la source d'un média quelconque. Les utilisateurs sont dans un salon commun qu'il peuvent créer et répondent aux mêmes questions en même temps. Un classement est établi en fonction de la vitesse de réponse de chacun.
+Réaliser un party-game multijoueurs en ligne en temps réel qui, à l'image d'un blindtest, vise à faire deviner aux utilisateurs connectés la source d'un média quelconque. Les utilisateurs sont dans un salon commun qu'ils peuvent créer et répondent aux mêmes questions en même temps. Un classement est établi en fonction de la vitesse de réponse de chacun.
 
 ### Logique de jeu
 Lorsqu'une partie démarre, une citation, une phrase ou un média est affiché à l'écran, les joueurs ont donc un certain temps (15 secondes par défaut, peut-être paramétrable pour le salon) pour trouver de quelle source provient cette phrase/image/etc :
@@ -11,9 +11,9 @@ Le joueur entre sa réponse sous forme de texte dans un champ prévu à cet effe
 <img src="https://i.imgur.com/cXvRQSj.png" width=600>
 </p>
 
-La réponse fournie par l'utilisateur sera analysée et sera légèrement permissive sur l'orthographe. Par exemple, la casse, les déterminants et les espaces ne seront pas pris en compte et la phrase sera tout de même acceptée si une ou deux lettres diffèrent.
+La réponse fournie par l'utilisateur sera analysée et sera légèrement permissive sur l'orthographe. Par exemple, la casse, les déterminants et les espaces ne seront pas pris en compte et la phrase sera tout de même acceptée si une ou deux lettres diffèrents.
 ### Questions posées
-Le jeu de questions posées aux utilisateurs est est défini à l'avance selon une catégorie (un thème) lié au salon lors de sa création. À chaque manche, une question est piochée au hasard dans la liste de questions sélectionnées en s'assurant qu'elle n'a pas été posée auparavant (dans la même partie).
+Le jeu de questions posées aux utilisateurs est défini à l'avance selon une catégorie (un thème) liée au salon lors de sa création. À chaque manche, une question est piochée au hasard dans la liste de questions sélectionnées en s'assurant qu'elle n'a pas été posée auparavant (dans la même partie).
 
 ### Début d'une partie
 Une partie commence lorsque le créateur du salon le décide. Lorsque que le salon est créé, les utilisateurs peuvent le rejoindre tant que le créateur du salon ne démarre pas la partie. Lorsque la partie est démarrée par le créateur, les joueurs ne peuvent pas rejoindre la partie avant le prochain tour. De manière générale, les joueurs rejoignant le salon en cours de partie devront attendre le tour suivant pour émettre une première réponse.
@@ -32,7 +32,7 @@ Fonctionnalité du jeu
 
 Gestion du contenu
 - Ajout de questions par les utilisateurs
-- Signalement de question
+- Signalement de questions
 - Page admin qui répertorie les signalements
 
 Question

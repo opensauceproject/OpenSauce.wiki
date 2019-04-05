@@ -82,6 +82,7 @@ exec /var/www/OpenSauce/shared/venv/bin/daphne -b 127.0.0.1 -p 8001 --access-log
 ## Redis-server
 Redis is used for channels (the django library for websockets)
 ### Supervisor
+**/etc/services/redis-server/run**
 ```bash
 #!/bin/sh
 set -xe
